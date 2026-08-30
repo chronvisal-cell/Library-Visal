@@ -1,0 +1,6 @@
+{
+  "name": "បណ្ណាល័យគណិតវិទ្យាឌីជីថលកម្ពុជា",
+  "description": "បណ្ណាល័យគណិតវិទ្យាឌីជីថលកម្ពុជា (CDML) រៀបចំដោយ លោកគ្រូ ជ្រុន វិសាល សម្រាប់រៀនរូបមន្ត ឯកសារ PDF វិញ្ញាសាបាក់ឌុប តេស្ត Quiz និងបន្ទប់ពិសោធន៍គណិតវិទ្យា",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
